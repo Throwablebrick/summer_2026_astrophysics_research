@@ -1,0 +1,15 @@
+*.pdf
+*.png
+*.jpg
+*images/
+**/images/
+*.dat
+*.csv
+__pycache*
+*.log
+4RRAB.py
+closest80/ogle_files/
+closest80/images/
+closest80/FSR1767_TXT_FILES/
+FEHm120/
+FSR1767_RRL_RVcurves_OLD/
