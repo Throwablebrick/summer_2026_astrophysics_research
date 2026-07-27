@@ -23,6 +23,7 @@ uncomment the lines with the print statements that you need and copy and paste t
 the fsr1767.fld file uses example.fld as a base and both example.fld and NGCwhatever.fld as general references
 there's a series of 6 lines commented out that are used to generate the two special manual inputs to the file
 there's also a series of 5 commented lines of an old attempt to get ra and dec values applied to RRabc.dat before I got RRabc_gaia.csv that I kept because the methods are interesting and took a good amount of time to write
+in general it will pring out the lines of a given category if you uncomment the coresponding line and then you copy and paste the output into your fld file
 ### howSpreadOut.py
 shows how spread out the sky fibers choices are by graphing them.
 It needs you to take in the output file from the remove_colon.py so you need to run that first with commas instead of spaces and a proper header that you can add manually to match what it expects
